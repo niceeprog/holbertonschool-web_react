@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "5.0",
+    "outDir": "./dist/",
+    "sourceMap": true,
+    "noImplicitAny": true,
+    "module": "es6",
+    "target": "es5",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "lib": ["es2015", "dom"],
+    "skipLibCheck": true
+  },
+  "include": ["js/**/*"],
+  "exclude": ["node_modules"]
+}
